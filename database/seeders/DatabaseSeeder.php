@@ -229,5 +229,7 @@ class DatabaseSeeder extends Seeder
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
